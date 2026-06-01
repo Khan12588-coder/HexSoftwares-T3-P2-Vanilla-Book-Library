@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Book Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 My Book Library</h1>
+    <nav>
+      <button class="nav-btn active" data-view="library">Library</button>
+      <button class="nav-btn" data-view="history">Borrow History</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Add Book Form -->
+    <section class="card">
+      <h2>Add New Book</h2>
+      <form id="book-form">
+        <input type="text" id="title" placeholder="Book Title" required>
+        <input type="text" id="author" placeholder="Author" required>
+        <select id="category" required>
+          <option value="">Select Category</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Non-Fiction">Non-Fiction</option>
+          <option value="Sci-Fi">Sci-Fi</option>
+          <option value="Biography">Biography</option>
+          <option value="Technology">Technology</option>
+        </select>
+        <button type="submit">Add Book</button>
+      </form>
+    </section>
+
+    <!-- Library View -->
+    <section id="library-view">
+      <div class="controls">
+        <input type="text" id="search" placeholder="🔍 Search by title or author...">
+        <select id="filter-category">
+          <option value="all">All Categories</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Non-Fiction">Non-Fiction</option>
+          <option value="Sci-Fi">Sci-Fi</option>
+          <option value="Biography">Biography</option>
+          <option value="Technology">Technology</option>
+        </select>
+      </div>
+      <div id="book-list" class="grid"></div>
+    </section>
+
+    <!-- History View -->
+    <section id="history-view" class="hidden">
+      <h2>Borrowing History</h2>
+      <div id="history-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
